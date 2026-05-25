@@ -1,0 +1,12 @@
+Data_Raw/
+MeatScan_Dataset/
+MeatScan_Dataset_Split/
+output/
+pic_test/
+output_qc_test/
+output_LOCBEEF/
+output_meatscan/
+output_mix/
+__pycache__/
+*.pyc
+ 
